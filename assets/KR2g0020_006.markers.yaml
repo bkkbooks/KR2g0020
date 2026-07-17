@@ -499,6 +499,7 @@ markers:
   - {type: indent, offset: 1953, content: 　　　, id: KR2g0020_krp_006-bkkind10}
   - {type: substitution, offset: 1954, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
   - {type: punctuation, offset: 1958, content: (, id: KR2g0020_krp_006-bkkpn1}
+  - {type: voice, offset: 1958, length: 3, name: note, id: n1}
   - {type: punctuation, offset: 1961, content: /, id: KR2g0020_krp_006-bkkpn2}
   - {type: punctuation, offset: 1961, content: ), id: KR2g0020_krp_006-bkkpn3}
   - {type: 'kr:newline', offset: 1961, content: '
@@ -806,4 +807,4 @@ markers:
 
       ', id: KR2g0020_krp_006-bkkkrnewl179}
   back: []
-hash: sha256:53beac178b20629adeeb7bf0f735353f9a687318abe2dfa83d3cf4218b06136d
+hash: sha256:6bd1d1a18065eb99cef616b6efbcde461cd998d196e79ba5d99e407d62fe3863
